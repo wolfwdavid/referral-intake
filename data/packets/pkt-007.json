@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-007",
+  "variant": "typed_standard",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Synthwell",
+    "patient_dob": "1973-04-11",
+    "member_id": "TRC-2724956",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-06-16",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-840716",
+    "referral_date": "2026-11-06",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-592569",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-067",
+  "variant": "low_quality_scan",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Harbor Samplewood",
+    "patient_dob": "1960-07-27",
+    "member_id": "HLH-3178444",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-10-21",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-582704",
+    "referral_date": "2026-11-15",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

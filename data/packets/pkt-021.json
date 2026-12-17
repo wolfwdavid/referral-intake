@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-021",
+  "variant": "typed_alternate",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Fixturon",
+    "patient_dob": "1950-10-24",
+    "member_id": "PCM-8531660",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-06-01",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-161015",
+    "referral_date": "2026-11-08",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

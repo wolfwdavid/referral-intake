@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-031",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Cedar Samplewood",
+    "patient_dob": "1948-12-25",
+    "member_id": "HLH-5508646",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-08-23",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-901751",
+    "referral_date": "2026-11-14",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": "AUTH-795348",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

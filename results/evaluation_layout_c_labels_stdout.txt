@@ -1,0 +1,36 @@
+{
+  "overall": {
+    "packets": 75,
+    "should_go_through": 35,
+    "went_through": 22,
+    "went_through_all_fields_correct": 21,
+    "went_through_with_wrong_field": 1,
+    "wrongly_passed": 0,
+    "wrongly_held": 13,
+    "correctly_held": 40,
+    "held_for_expected_reason": 31,
+    "decision_correct": 62,
+    "field_accuracy": 0.78,
+    "straight_through_rate": 0.2933,
+    "straight_through_ceiling": 0.4667
+  },
+  "validator_on_true_fields": {
+    "packets": 75,
+    "decision_correct": 75,
+    "rules_exact": 75
+  },
+  "handoff": {
+    "submitted": 22,
+    "accepted": 22,
+    "rejected": 0,
+    "failed": 0,
+    "faults_injected": 10,
+    "http_attempts": 32,
+    "referrals_created": 22,
+    "replayed": 22,
+    "replay_accepted": 22,
+    "referrals_created_by_replay": 0,
+    "duplicates": 0
+  }
+}
+wrote results\evaluation_layout_c_labels.json

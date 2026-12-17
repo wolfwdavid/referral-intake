@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-003",
+  "variant": "typed_standard",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Mockridge",
+    "patient_dob": "1972-06-18",
+    "member_id": "HLH-8383790",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-01-14",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-856920",
+    "referral_date": "2026-11-14",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

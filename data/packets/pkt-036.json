@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-036",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Indigo Samplewood",
+    "patient_dob": "1944-01-28",
+    "member_id": "TRC-5519777",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-05-06",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-283165",
+    "referral_date": "2026-11-20",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

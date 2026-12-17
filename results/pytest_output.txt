@@ -1,0 +1,56 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- <project>\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <project>
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 45 items
+
+tests/test_extract.py::test_standard_layout_reads_every_field PASSED     [  2%]
+tests/test_extract.py::test_alternate_layout_reads_every_field PASSED    [  4%]
+tests/test_extract.py::test_blank_values_come_back_empty_not_borrowed_from_the_next_line[A] PASSED [  6%]
+tests/test_extract.py::test_blank_values_come_back_empty_not_borrowed_from_the_next_line[B] PASSED [  8%]
+tests/test_extract.py::test_missing_card_page_leaves_member_id_and_coverage_empty PASSED [ 11%]
+tests/test_extract.py::test_diagnosis_text_without_a_code_is_not_mistaken_for_a_code PASSED [ 13%]
+tests/test_extract.py::test_image_only_scan_is_reported_unreadable PASSED [ 15%]
+tests/test_extract.py::test_unseen_layout_is_mostly_unread_until_its_labels_are_configured PASSED [ 17%]
+tests/test_extract.py::test_handwritten_values_are_read_as_written_not_corrected PASSED [ 20%]
+tests/test_extract.py::test_two_digit_years PASSED                       [ 22%]
+tests/test_extract.py::test_claude_extractor_refuses_to_run_without_a_key PASSED [ 24%]
+tests/test_handoff.py::test_complete_referral_is_accepted PASSED         [ 26%]
+tests/test_handoff.py::test_malformed_referral_is_rejected_and_not_retried[change0] PASSED [ 28%]
+tests/test_handoff.py::test_malformed_referral_is_rejected_and_not_retried[change1] PASSED [ 31%]
+tests/test_handoff.py::test_malformed_referral_is_rejected_and_not_retried[change2] PASSED [ 33%]
+tests/test_handoff.py::test_malformed_referral_is_rejected_and_not_retried[change3] PASSED [ 35%]
+tests/test_handoff.py::test_request_without_idempotency_key_is_rejected PASSED [ 37%]
+tests/test_handoff.py::test_retry_after_server_error PASSED              [ 40%]
+tests/test_handoff.py::test_retry_after_lost_response_does_not_create_a_duplicate PASSED [ 42%]
+tests/test_handoff.py::test_resubmitting_the_same_referral_returns_the_same_record PASSED [ 44%]
+tests/test_handoff.py::test_different_referrals_get_different_keys_and_records PASSED [ 46%]
+tests/test_handoff.py::test_reusing_a_key_for_a_different_referral_is_a_conflict PASSED [ 48%]
+tests/test_handoff.py::test_retry_after_connection_error PASSED          [ 51%]
+tests/test_handoff.py::test_gives_up_after_max_attempts PASSED           [ 53%]
+tests/test_validate.py::test_complete_referral_has_no_findings PASSED    [ 55%]
+tests/test_validate.py::test_required_field_missing[patient_name-None] PASSED [ 57%]
+tests/test_validate.py::test_required_field_missing[member_id-] PASSED   [ 60%]
+tests/test_validate.py::test_required_field_missing[signed-False] PASSED [ 62%]
+tests/test_validate.py::test_required_field_missing[referral_date-None] PASSED [ 64%]
+tests/test_validate.py::test_required_field_missing[hcpcs_code-None] PASSED [ 66%]
+tests/test_validate.py::test_missing_signature_tells_staff_to_request_it PASSED [ 68%]
+tests/test_validate.py::test_diagnosis_code_format[G47.33-True] PASSED   [ 71%]
+tests/test_validate.py::test_diagnosis_code_format[J44.9-True] PASSED    [ 73%]
+tests/test_validate.py::test_diagnosis_code_format[I50-True] PASSED      [ 75%]
+tests/test_validate.py::test_diagnosis_code_format[327.23-False] PASSED  [ 77%]
+tests/test_validate.py::test_diagnosis_code_format[G4733-False] PASSED   [ 80%]
+tests/test_validate.py::test_diagnosis_code_format[M62.8l-False] PASSED  [ 82%]
+tests/test_validate.py::test_authorisation_required_for_listed_codes_only PASSED [ 84%]
+tests/test_validate.py::test_referral_age_limit_is_per_payer PASSED      [ 86%]
+tests/test_validate.py::test_insurance_must_be_active PASSED             [ 88%]
+tests/test_validate.py::test_unknown_payer_is_held PASSED                [ 91%]
+tests/test_validate.py::test_unreadable_scan_gets_one_clear_finding PASSED [ 93%]
+tests/test_validate.py::test_mostly_empty_extraction_is_reported_as_unrecognised_form PASSED [ 95%]
+tests/test_validate.py::test_every_finding_has_a_reason_and_an_action PASSED [ 97%]
+tests/test_validate.py::test_rules_file_change_takes_effect_without_code_changes PASSED [100%]
+
+============================= 45 passed in 3.44s ==============================

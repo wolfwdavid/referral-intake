@@ -1,0 +1,16 @@
+# Extra labels for the third form layout ("Equipment Order Request").
+# Deliberately NOT part of the default configuration: the baseline evaluation
+# shows what happens when an unseen form arrives, and the second evaluation
+# run shows the effect of adding these labels (a configuration-only change).
+patient_name: ["Beneficiary"]
+patient_dob: ["Birth date"]
+payer: ["Health plan"]
+member_id: ["Subscriber no."]
+coverage_end: ["Plan termination"]
+referring_provider: ["Ordering clinician"]
+provider_id: ["Clinician ref"]
+referral_date: ["Order written"]
+diagnosis_code: ["Primary dx"]
+hcpcs_code: ["Equipment code"]
+auth_number: ["Approval ref"]
+signed: ["Clinician sign-off"]

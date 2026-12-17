@@ -1,0 +1,17 @@
+# Which printed labels on a referral form map to which field.
+# Matching ignores upper/lower case. A label matches a line that is either
+#   "Label: value"   or   "LABEL" on its own line with the value on the next line.
+# To onboard a referring office that uses a different form, add its labels here
+# (or in a second file passed alongside this one, see config/layout_c_labels.yaml).
+patient_name: ["Patient Name", "PT NAME"]
+patient_dob: ["Date of Birth", "DOB"]
+payer: ["Insurance", "INS CARRIER"]
+member_id: ["Member ID", "MEMBER #"]
+coverage_end: ["Coverage End Date", "COVERAGE THRU"]
+referring_provider: ["Referring Provider", "REFERRING MD"]
+provider_id: ["Provider ID", "PROVIDER NO."]
+referral_date: ["Referral Date", "DATE OF REFERRAL"]
+diagnosis_code: ["Diagnosis (ICD-10)", "Assessment"]
+hcpcs_code: ["HCPCS Code", "ITEM / HCPCS"]
+auth_number: ["Authorization Number", "AUTH #"]
+signed: ["Physician Signature", "MD SIGNATURE"]

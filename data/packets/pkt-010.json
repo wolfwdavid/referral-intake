@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-010",
+  "variant": "typed_standard",
+  "scenario": "stale_referral",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Fern Testerly",
+    "patient_dob": "1978-03-08",
+    "member_id": "PCM-2605018",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-02-16",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-399576",
+    "referral_date": "2026-05-27",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-168509",
+    "signed": true
+  },
+  "expected_rules": [
+    "referral_too_old"
+  ],
+  "expected_decision": "hold"
+}

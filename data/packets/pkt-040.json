@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-040",
+  "variant": "unseen_layout",
+  "scenario": "stale_referral",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Harbor Fauxley",
+    "patient_dob": "1989-10-24",
+    "member_id": "HLH-9629051",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-07-07",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-709508",
+    "referral_date": "2026-05-03",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": "AUTH-232198",
+    "signed": true
+  },
+  "expected_rules": [
+    "referral_too_old"
+  ],
+  "expected_decision": "hold"
+}

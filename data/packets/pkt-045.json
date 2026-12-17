@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-045",
+  "variant": "unseen_layout",
+  "scenario": "missing_referral_date",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Garnet Fixturon",
+    "patient_dob": "1944-02-19",
+    "member_id": "HLH-8439121",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-05-20",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-298841",
+    "referral_date": null,
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": "AUTH-221929",
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:referral_date"
+  ],
+  "expected_decision": "hold"
+}

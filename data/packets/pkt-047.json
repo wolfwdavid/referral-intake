@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-047",
+  "variant": "handwritten",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Alder Fauxley",
+    "patient_dob": "1978-01-11",
+    "member_id": "HLH-8313563",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-10-28",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-977072",
+    "referral_date": "2026-11-13",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

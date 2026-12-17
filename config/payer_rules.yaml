@@ -1,0 +1,96 @@
+# Payer rules for referral intake. Edit this file to change what gets held.
+# All payers, limits and authorisation lists below are FICTIONAL examples.
+#
+# How it works:
+#   - "defaults" apply to every payer.
+#   - Anything listed under a payer replaces the default for that payer only.
+#   - "staff_messages" is the wording staff see when a referral is held.
+#     Words in {curly braces} are filled in automatically; leave them as they are.
+
+defaults:
+  required_fields:
+    - patient_name
+    - patient_dob
+    - member_id
+    - payer
+    - coverage_end
+    - referring_provider
+    - provider_id
+    - referral_date
+    - diagnosis_code
+    - hcpcs_code
+    - signed
+  max_referral_age_days: 90
+  # Letter, digit, letter-or-digit, then optionally a dot and 1-4 more characters (e.g. G47.33).
+  diagnosis_code_pattern: '^[A-TV-Z][0-9][0-9A-Z](\.[0-9A-Z]{1,4})?$'
+  auth_required_hcpcs: []
+  # If this many required fields come back empty, treat the packet as a form we
+  # do not recognise instead of listing every field as missing.
+  unrecognized_form_min_missing: 6
+
+payers:
+  Harborlight Health Plan:
+    max_referral_age_days: 60
+    auth_required_hcpcs: [E0601, K0001]
+  Pinecrest Mutual:
+    auth_required_hcpcs: [E1390, E0260, K0001]
+  Tri-River Community Plan:
+    max_referral_age_days: 30
+    auth_required_hcpcs: [K0001]
+
+staff_messages:
+  unreadable:
+    reason: "This packet is an image-only scan and could not be read automatically."
+    action: "Key the referral in by hand from the fax image."
+  unrecognized_form:
+    reason: "{count} required fields could not be found; this looks like a form layout we have not been set up to read."
+    action: "Key the referral in by hand, and send the form to your implementation contact so its labels can be added."
+  unknown_payer:
+    reason: "The insurance on the packet ({payer}) is not one we have rules for."
+    action: "Check the payer name against the card; if it is a new payer, ask your implementation contact to add it."
+  diagnosis_format:
+    reason: "The diagnosis code ({value}) is not a valid ICD-10 format."
+    action: "Ask the referring office for the ICD-10 diagnosis code."
+  auth_required:
+    reason: "{payer} requires prior authorisation for {hcpcs} and no authorisation number is on the packet."
+    action: "Start a prior authorisation with {payer}, or request the authorisation number from the referring office."
+  referral_too_old:
+    reason: "The referral is {days} days old; {payer} accepts referrals up to {max_days} days old."
+    action: "Request an updated, re-dated order from the referring office."
+  insurance_inactive:
+    reason: "Coverage ended on {date}."
+    action: "Call the patient to confirm current insurance and get a copy of the new card."
+  missing:
+    patient_name:
+      reason: "Patient name is missing."
+      action: "Request the patient name from the referring office."
+    patient_dob:
+      reason: "Patient date of birth is missing or could not be read."
+      action: "Check the fax image; if it is not there, request the date of birth from the referring office."
+    member_id:
+      reason: "Insurance member ID is missing."
+      action: "Request a copy of the insurance card from the referring office or the patient."
+    payer:
+      reason: "Insurance name is missing."
+      action: "Request a copy of the insurance card from the referring office or the patient."
+    coverage_end:
+      reason: "Coverage dates are missing (no readable insurance card)."
+      action: "Request a copy of the insurance card from the referring office or the patient."
+    referring_provider:
+      reason: "Referring provider name is missing."
+      action: "Call the fax-back number on the cover page to identify the referring provider."
+    provider_id:
+      reason: "Referring provider ID is missing."
+      action: "Look the provider up in the provider directory or request it from the referring office."
+    referral_date:
+      reason: "The referral date is missing or could not be read."
+      action: "Check the fax image; if it is not dated, request a dated order from the referring office."
+    diagnosis_code:
+      reason: "No diagnosis code is on the packet."
+      action: "Ask the referring office for the ICD-10 diagnosis code."
+    hcpcs_code:
+      reason: "The equipment (HCPCS) code is missing."
+      action: "Confirm the ordered item with the referring office."
+    signed:
+      reason: "The physician signature is missing."
+      action: "Request missing signature from the referring office (fax the order form back for signature)."

@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-049",
+  "variant": "handwritten",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Fern Fauxley",
+    "patient_dob": "1988-11-11",
+    "member_id": "TRC-8078247",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-01-27",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-843447",
+    "referral_date": "2026-11-07",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-064",
+  "variant": "low_quality_scan",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Garnet Mockridge",
+    "patient_dob": "1959-06-18",
+    "member_id": "TRC-4432907",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-09-02",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-284191",
+    "referral_date": "2026-11-11",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

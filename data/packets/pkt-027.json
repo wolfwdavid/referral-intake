@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-027",
+  "variant": "typed_alternate",
+  "scenario": "malformed_diagnosis",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Fern Testerly",
+    "patient_dob": "1980-06-28",
+    "member_id": "PCM-4054361",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-10-08",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-977116",
+    "referral_date": "2026-11-09",
+    "diagnosis_code": "728.87",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-627284",
+    "signed": true
+  },
+  "expected_rules": [
+    "diagnosis_format"
+  ],
+  "expected_decision": "hold"
+}

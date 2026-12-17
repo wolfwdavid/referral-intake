@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-017",
+  "variant": "typed_alternate",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Dune Synthwell",
+    "patient_dob": "1951-03-04",
+    "member_id": "TRC-3019853",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-02-19",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-664235",
+    "referral_date": "2026-11-16",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-719226",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

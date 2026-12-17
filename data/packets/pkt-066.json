@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-066",
+  "variant": "low_quality_scan",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Mockridge",
+    "patient_dob": "1943-01-06",
+    "member_id": "PCM-3815537",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-10-13",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-458531",
+    "referral_date": "2026-11-09",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": "AUTH-801350",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

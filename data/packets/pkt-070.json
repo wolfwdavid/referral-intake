@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-070",
+  "variant": "low_quality_scan",
+  "scenario": "stale_referral",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Garnet Synthwell",
+    "patient_dob": "1944-10-17",
+    "member_id": "PCM-6482594",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-05-18",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-867845",
+    "referral_date": "2026-06-19",
+    "diagnosis_code": "J44.9",
+    "hcpcs_code": "E1390",
+    "auth_number": "AUTH-853429",
+    "signed": true
+  },
+  "expected_rules": [
+    "referral_too_old"
+  ],
+  "expected_decision": "hold"
+}

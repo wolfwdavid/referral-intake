@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-023",
+  "variant": "typed_alternate",
+  "scenario": "missing_signature",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Samplewood",
+    "patient_dob": "1956-05-06",
+    "member_id": "PCM-3122617",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-06-22",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-379537",
+    "referral_date": "2026-11-16",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": "AUTH-729857",
+    "signed": false
+  },
+  "expected_rules": [
+    "missing:signed"
+  ],
+  "expected_decision": "hold"
+}

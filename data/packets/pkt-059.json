@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-059",
+  "variant": "handwritten",
+  "scenario": "missing_diagnosis",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Fixturon",
+    "patient_dob": "1965-04-03",
+    "member_id": "TRC-8221077",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-04-25",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-477111",
+    "referral_date": "2026-11-20",
+    "diagnosis_code": null,
+    "hcpcs_code": "E1390",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:diagnosis_code"
+  ],
+  "expected_decision": "hold"
+}

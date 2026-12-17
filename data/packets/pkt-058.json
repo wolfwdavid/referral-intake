@@ -1,0 +1,25 @@
+{
+  "packet_id": "pkt-058",
+  "variant": "handwritten",
+  "scenario": "missing_member_id",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Fern Mockridge",
+    "patient_dob": "1981-04-28",
+    "member_id": null,
+    "payer": "Harborlight Health Plan",
+    "coverage_end": null,
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-704663",
+    "referral_date": "2026-11-15",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:member_id",
+    "missing:coverage_end"
+  ],
+  "expected_decision": "hold"
+}

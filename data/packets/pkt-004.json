@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-004",
+  "variant": "typed_standard",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Alder Demoford",
+    "patient_dob": "1979-06-06",
+    "member_id": "TRC-6137341",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-09-07",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-226194",
+    "referral_date": "2026-11-15",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": "AUTH-493921",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

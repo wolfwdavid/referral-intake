@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-061",
+  "variant": "low_quality_scan",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Garnet Samplewood",
+    "patient_dob": "1978-04-19",
+    "member_id": "TRC-9190248",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-03-07",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-154992",
+    "referral_date": "2026-11-16",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

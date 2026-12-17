@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-006",
+  "variant": "typed_standard",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Cedar Fixturon",
+    "patient_dob": "1969-01-08",
+    "member_id": "TRC-6272041",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-02-28",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-750515",
+    "referral_date": "2026-11-10",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

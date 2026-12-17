@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-050",
+  "variant": "handwritten",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Briar Placeholder",
+    "patient_dob": "1966-08-07",
+    "member_id": "PCM-8885236",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-01-17",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-502560",
+    "referral_date": "2026-11-24",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

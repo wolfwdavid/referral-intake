@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-015",
+  "variant": "typed_standard",
+  "scenario": "missing_referral_date",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Indigo Demoford",
+    "patient_dob": "1969-07-23",
+    "member_id": "PCM-3139763",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-02-03",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-114836",
+    "referral_date": null,
+    "diagnosis_code": "J44.9",
+    "hcpcs_code": "E1390",
+    "auth_number": "AUTH-219373",
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:referral_date"
+  ],
+  "expected_decision": "hold"
+}

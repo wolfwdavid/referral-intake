@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-038",
+  "variant": "unseen_layout",
+  "scenario": "missing_signature",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Briar Demoford",
+    "patient_dob": "1965-05-27",
+    "member_id": "PCM-2792196",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-01-04",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-982339",
+    "referral_date": "2026-11-21",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": "AUTH-599683",
+    "signed": false
+  },
+  "expected_rules": [
+    "missing:signed"
+  ],
+  "expected_decision": "hold"
+}

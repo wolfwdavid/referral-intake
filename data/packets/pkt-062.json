@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-062",
+  "variant": "low_quality_scan",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Fixturon",
+    "patient_dob": "1955-07-18",
+    "member_id": "TRC-6686160",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-01-23",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-879513",
+    "referral_date": "2026-11-27",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-181943",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

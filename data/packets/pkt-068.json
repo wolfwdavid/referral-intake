@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-068",
+  "variant": "low_quality_scan",
+  "scenario": "missing_signature",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Indigo Placeholder",
+    "patient_dob": "1945-02-21",
+    "member_id": "TRC-4191936",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-08-23",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-347603",
+    "referral_date": "2026-11-20",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": "AUTH-673828",
+    "signed": false
+  },
+  "expected_rules": [
+    "missing:signed"
+  ],
+  "expected_decision": "hold"
+}

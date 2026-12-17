@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-022",
+  "variant": "typed_alternate",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Fern Testerly",
+    "patient_dob": "1948-06-19",
+    "member_id": "HLH-4943415",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-05-19",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-754591",
+    "referral_date": "2026-11-22",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": "AUTH-746732",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

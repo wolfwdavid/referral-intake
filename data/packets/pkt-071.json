@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-071",
+  "variant": "low_quality_scan",
+  "scenario": "inactive_insurance",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Cedar Fixturon",
+    "patient_dob": "1969-01-24",
+    "member_id": "HLH-2820167",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2026-07-08",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-463490",
+    "referral_date": "2026-11-24",
+    "diagnosis_code": "J44.9",
+    "hcpcs_code": "E1390",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "insurance_inactive"
+  ],
+  "expected_decision": "hold"
+}

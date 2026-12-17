@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-002",
+  "variant": "typed_standard",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Briar Fixturon",
+    "patient_dob": "1990-03-28",
+    "member_id": "TRC-6527019",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-11-02",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-679734",
+    "referral_date": "2026-11-09",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

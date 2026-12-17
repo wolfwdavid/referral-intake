@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-032",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Cedar Fauxley",
+    "patient_dob": "1950-02-16",
+    "member_id": "PCM-1331818",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-07-03",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-895394",
+    "referral_date": "2026-11-13",
+    "diagnosis_code": "J44.9",
+    "hcpcs_code": "E1390",
+    "auth_number": "AUTH-110037",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

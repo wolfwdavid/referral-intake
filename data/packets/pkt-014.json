@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-014",
+  "variant": "typed_standard",
+  "scenario": "missing_diagnosis",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Briar Synthwell",
+    "patient_dob": "1974-06-09",
+    "member_id": "TRC-9056532",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-09-21",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-501298",
+    "referral_date": "2026-11-15",
+    "diagnosis_code": null,
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:diagnosis_code"
+  ],
+  "expected_decision": "hold"
+}

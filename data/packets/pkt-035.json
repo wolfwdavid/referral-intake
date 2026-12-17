@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-035",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Testerly",
+    "patient_dob": "1955-11-13",
+    "member_id": "PCM-1718945",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-04-28",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-684805",
+    "referral_date": "2026-11-25",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

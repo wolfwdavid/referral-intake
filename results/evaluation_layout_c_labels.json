@@ -1,0 +1,1420 @@
+{
+  "meta": {
+    "packets": 75,
+    "as_of": "2026-12-01",
+    "extractor": "rules",
+    "label_files": [
+      "field_labels.yaml",
+      "layout_c_labels.yaml"
+    ],
+    "fields_scored": [
+      "patient_name",
+      "patient_dob",
+      "member_id",
+      "payer",
+      "coverage_end",
+      "referring_provider",
+      "provider_id",
+      "referral_date",
+      "diagnosis_code",
+      "hcpcs_code",
+      "auth_number",
+      "signed"
+    ],
+    "intake_api": "in-process"
+  },
+  "overall": {
+    "packets": 75,
+    "should_go_through": 35,
+    "went_through": 22,
+    "went_through_all_fields_correct": 21,
+    "went_through_with_wrong_field": 1,
+    "wrongly_passed": 0,
+    "wrongly_held": 13,
+    "correctly_held": 40,
+    "held_for_expected_reason": 31,
+    "decision_correct": 62,
+    "field_accuracy": 0.78,
+    "straight_through_rate": 0.2933,
+    "straight_through_ceiling": 0.4667
+  },
+  "by_variant": {
+    "typed_standard": {
+      "packets": 15,
+      "should_go_through": 7,
+      "went_through": 7,
+      "went_through_all_fields_correct": 7,
+      "went_through_with_wrong_field": 0,
+      "wrongly_passed": 0,
+      "wrongly_held": 0,
+      "correctly_held": 8,
+      "held_for_expected_reason": 8,
+      "decision_correct": 15,
+      "field_accuracy": 1.0,
+      "straight_through_rate": 0.4667
+    },
+    "typed_alternate": {
+      "packets": 15,
+      "should_go_through": 7,
+      "went_through": 7,
+      "went_through_all_fields_correct": 7,
+      "went_through_with_wrong_field": 0,
+      "wrongly_passed": 0,
+      "wrongly_held": 0,
+      "correctly_held": 8,
+      "held_for_expected_reason": 8,
+      "decision_correct": 15,
+      "field_accuracy": 1.0,
+      "straight_through_rate": 0.4667
+    },
+    "unseen_layout": {
+      "packets": 15,
+      "should_go_through": 7,
+      "went_through": 7,
+      "went_through_all_fields_correct": 7,
+      "went_through_with_wrong_field": 0,
+      "wrongly_passed": 0,
+      "wrongly_held": 0,
+      "correctly_held": 8,
+      "held_for_expected_reason": 8,
+      "decision_correct": 15,
+      "field_accuracy": 1.0,
+      "straight_through_rate": 0.4667
+    },
+    "handwritten": {
+      "packets": 15,
+      "should_go_through": 7,
+      "went_through": 1,
+      "went_through_all_fields_correct": 0,
+      "went_through_with_wrong_field": 1,
+      "wrongly_passed": 0,
+      "wrongly_held": 6,
+      "correctly_held": 8,
+      "held_for_expected_reason": 7,
+      "decision_correct": 9,
+      "field_accuracy": 0.8333,
+      "straight_through_rate": 0.0667
+    },
+    "low_quality_scan": {
+      "packets": 15,
+      "should_go_through": 7,
+      "went_through": 0,
+      "went_through_all_fields_correct": 0,
+      "went_through_with_wrong_field": 0,
+      "wrongly_passed": 0,
+      "wrongly_held": 7,
+      "correctly_held": 8,
+      "held_for_expected_reason": 0,
+      "decision_correct": 8,
+      "field_accuracy": 0.0667,
+      "straight_through_rate": 0.0
+    }
+  },
+  "field_accuracy": {
+    "patient_name": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 0.6,
+      "low_quality_scan": 0.0,
+      "all": 0.72
+    },
+    "patient_dob": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 0.6667,
+      "low_quality_scan": 0.0,
+      "all": 0.7333
+    },
+    "member_id": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0667,
+      "all": 0.8133
+    },
+    "payer": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0,
+      "all": 0.8
+    },
+    "coverage_end": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0667,
+      "all": 0.8133
+    },
+    "referring_provider": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0,
+      "all": 0.8
+    },
+    "provider_id": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0,
+      "all": 0.8
+    },
+    "referral_date": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 0.4,
+      "low_quality_scan": 0.0667,
+      "all": 0.6933
+    },
+    "diagnosis_code": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 0.5333,
+      "low_quality_scan": 0.0667,
+      "all": 0.72
+    },
+    "hcpcs_code": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0,
+      "all": 0.8
+    },
+    "auth_number": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 0.8,
+      "low_quality_scan": 0.5333,
+      "all": 0.8667
+    },
+    "signed": {
+      "typed_standard": 1.0,
+      "typed_alternate": 1.0,
+      "unseen_layout": 1.0,
+      "handwritten": 1.0,
+      "low_quality_scan": 0.0,
+      "all": 0.8
+    }
+  },
+  "validator_on_true_fields": {
+    "packets": 75,
+    "decision_correct": 75,
+    "rules_exact": 75
+  },
+  "handoff": {
+    "submitted": 22,
+    "accepted": 22,
+    "rejected": 0,
+    "failed": 0,
+    "faults_injected": 10,
+    "http_attempts": 32,
+    "referrals_created": 22,
+    "replayed": 22,
+    "replay_accepted": 22,
+    "referrals_created_by_replay": 0,
+    "duplicates": 0
+  },
+  "claude_extractor": {
+    "status": "not_evaluated",
+    "reason": "ANTHROPIC_API_KEY was not set; no document content was sent anywhere"
+  },
+  "packets": [
+    {
+      "packet_id": "pkt-001",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-002",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-003",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-004",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-005",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-006",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-007",
+      "variant": "typed_standard",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-008",
+      "variant": "typed_standard",
+      "scenario": "missing_signature",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:signed"
+      ],
+      "found_rules": [
+        "missing:signed"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-009",
+      "variant": "typed_standard",
+      "scenario": "missing_auth_number",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "auth_required"
+      ],
+      "found_rules": [
+        "auth_required"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-010",
+      "variant": "typed_standard",
+      "scenario": "stale_referral",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "referral_too_old"
+      ],
+      "found_rules": [
+        "referral_too_old"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-011",
+      "variant": "typed_standard",
+      "scenario": "inactive_insurance",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "insurance_inactive"
+      ],
+      "found_rules": [
+        "insurance_inactive"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-012",
+      "variant": "typed_standard",
+      "scenario": "malformed_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "diagnosis_format"
+      ],
+      "found_rules": [
+        "diagnosis_format"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-013",
+      "variant": "typed_standard",
+      "scenario": "missing_member_id",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "found_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-014",
+      "variant": "typed_standard",
+      "scenario": "missing_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:diagnosis_code"
+      ],
+      "found_rules": [
+        "missing:diagnosis_code"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-015",
+      "variant": "typed_standard",
+      "scenario": "missing_referral_date",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:referral_date"
+      ],
+      "found_rules": [
+        "missing:referral_date"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-016",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-017",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-018",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-019",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-020",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-021",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-022",
+      "variant": "typed_alternate",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-023",
+      "variant": "typed_alternate",
+      "scenario": "missing_signature",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:signed"
+      ],
+      "found_rules": [
+        "missing:signed"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-024",
+      "variant": "typed_alternate",
+      "scenario": "missing_auth_number",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "auth_required"
+      ],
+      "found_rules": [
+        "auth_required"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-025",
+      "variant": "typed_alternate",
+      "scenario": "stale_referral",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "referral_too_old"
+      ],
+      "found_rules": [
+        "referral_too_old"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-026",
+      "variant": "typed_alternate",
+      "scenario": "inactive_insurance",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "insurance_inactive"
+      ],
+      "found_rules": [
+        "insurance_inactive"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-027",
+      "variant": "typed_alternate",
+      "scenario": "malformed_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "diagnosis_format"
+      ],
+      "found_rules": [
+        "diagnosis_format"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-028",
+      "variant": "typed_alternate",
+      "scenario": "missing_member_id",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "found_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-029",
+      "variant": "typed_alternate",
+      "scenario": "missing_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:diagnosis_code"
+      ],
+      "found_rules": [
+        "missing:diagnosis_code"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-030",
+      "variant": "typed_alternate",
+      "scenario": "missing_referral_date",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:referral_date"
+      ],
+      "found_rules": [
+        "missing:referral_date"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-031",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-032",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-033",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-034",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-035",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-036",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-037",
+      "variant": "unseen_layout",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-038",
+      "variant": "unseen_layout",
+      "scenario": "missing_signature",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:signed"
+      ],
+      "found_rules": [
+        "missing:signed"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-039",
+      "variant": "unseen_layout",
+      "scenario": "missing_auth_number",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "auth_required"
+      ],
+      "found_rules": [
+        "auth_required"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-040",
+      "variant": "unseen_layout",
+      "scenario": "stale_referral",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "referral_too_old"
+      ],
+      "found_rules": [
+        "referral_too_old"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-041",
+      "variant": "unseen_layout",
+      "scenario": "inactive_insurance",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "insurance_inactive"
+      ],
+      "found_rules": [
+        "insurance_inactive"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-042",
+      "variant": "unseen_layout",
+      "scenario": "malformed_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "diagnosis_format"
+      ],
+      "found_rules": [
+        "diagnosis_format"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-043",
+      "variant": "unseen_layout",
+      "scenario": "missing_member_id",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "found_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-044",
+      "variant": "unseen_layout",
+      "scenario": "missing_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:diagnosis_code"
+      ],
+      "found_rules": [
+        "missing:diagnosis_code"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-045",
+      "variant": "unseen_layout",
+      "scenario": "missing_referral_date",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:referral_date"
+      ],
+      "found_rules": [
+        "missing:referral_date"
+      ],
+      "wrong_fields": []
+    },
+    {
+      "packet_id": "pkt-046",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "diagnosis_format",
+        "missing:patient_dob"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "diagnosis_code"
+      ]
+    },
+    {
+      "packet_id": "pkt-047",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "diagnosis_format"
+      ],
+      "wrong_fields": [
+        "diagnosis_code"
+      ]
+    },
+    {
+      "packet_id": "pkt-048",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "referral_date"
+      ]
+    },
+    {
+      "packet_id": "pkt-049",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "referral_date"
+      ]
+    },
+    {
+      "packet_id": "pkt-050",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "accept",
+      "expected_rules": [],
+      "found_rules": [],
+      "wrong_fields": [
+        "patient_name"
+      ]
+    },
+    {
+      "packet_id": "pkt-051",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "missing:patient_dob",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "patient_dob",
+        "referral_date"
+      ]
+    },
+    {
+      "packet_id": "pkt-052",
+      "variant": "handwritten",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "missing:patient_dob",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "referral_date"
+      ]
+    },
+    {
+      "packet_id": "pkt-053",
+      "variant": "handwritten",
+      "scenario": "missing_signature",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:signed"
+      ],
+      "found_rules": [
+        "missing:referral_date",
+        "missing:signed"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "referral_date",
+        "auth_number"
+      ]
+    },
+    {
+      "packet_id": "pkt-054",
+      "variant": "handwritten",
+      "scenario": "missing_auth_number",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "auth_required"
+      ],
+      "found_rules": [
+        "auth_required",
+        "missing:patient_dob"
+      ],
+      "wrong_fields": [
+        "patient_dob",
+        "diagnosis_code"
+      ]
+    },
+    {
+      "packet_id": "pkt-055",
+      "variant": "handwritten",
+      "scenario": "stale_referral",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "referral_too_old"
+      ],
+      "found_rules": [
+        "diagnosis_format",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "referral_date",
+        "diagnosis_code",
+        "auth_number"
+      ]
+    },
+    {
+      "packet_id": "pkt-056",
+      "variant": "handwritten",
+      "scenario": "inactive_insurance",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "insurance_inactive"
+      ],
+      "found_rules": [
+        "insurance_inactive",
+        "missing:patient_dob",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "referral_date",
+        "diagnosis_code"
+      ]
+    },
+    {
+      "packet_id": "pkt-057",
+      "variant": "handwritten",
+      "scenario": "malformed_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "diagnosis_format"
+      ],
+      "found_rules": [
+        "diagnosis_format"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "auth_number"
+      ]
+    },
+    {
+      "packet_id": "pkt-058",
+      "variant": "handwritten",
+      "scenario": "missing_member_id",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "found_rules": [
+        "diagnosis_format",
+        "missing:coverage_end",
+        "missing:member_id",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "referral_date",
+        "diagnosis_code"
+      ]
+    },
+    {
+      "packet_id": "pkt-059",
+      "variant": "handwritten",
+      "scenario": "missing_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:diagnosis_code"
+      ],
+      "found_rules": [
+        "missing:diagnosis_code",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "referral_date"
+      ]
+    },
+    {
+      "packet_id": "pkt-060",
+      "variant": "handwritten",
+      "scenario": "missing_referral_date",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:referral_date"
+      ],
+      "found_rules": [
+        "diagnosis_format",
+        "missing:referral_date"
+      ],
+      "wrong_fields": [
+        "diagnosis_code"
+      ]
+    },
+    {
+      "packet_id": "pkt-061",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-062",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-063",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-064",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-065",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-066",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-067",
+      "variant": "low_quality_scan",
+      "scenario": "complete",
+      "expected_decision": "accept",
+      "decision": "hold",
+      "expected_rules": [],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-068",
+      "variant": "low_quality_scan",
+      "scenario": "missing_signature",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:signed"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-069",
+      "variant": "low_quality_scan",
+      "scenario": "missing_auth_number",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "auth_required"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-070",
+      "variant": "low_quality_scan",
+      "scenario": "stale_referral",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "referral_too_old"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-071",
+      "variant": "low_quality_scan",
+      "scenario": "inactive_insurance",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "insurance_inactive"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-072",
+      "variant": "low_quality_scan",
+      "scenario": "malformed_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "diagnosis_format"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-073",
+      "variant": "low_quality_scan",
+      "scenario": "missing_member_id",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:coverage_end",
+        "missing:member_id"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "payer",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-074",
+      "variant": "low_quality_scan",
+      "scenario": "missing_diagnosis",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:diagnosis_code"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "referral_date",
+        "hcpcs_code",
+        "signed"
+      ]
+    },
+    {
+      "packet_id": "pkt-075",
+      "variant": "low_quality_scan",
+      "scenario": "missing_referral_date",
+      "expected_decision": "hold",
+      "decision": "hold",
+      "expected_rules": [
+        "missing:referral_date"
+      ],
+      "found_rules": [
+        "unreadable"
+      ],
+      "wrong_fields": [
+        "patient_name",
+        "patient_dob",
+        "member_id",
+        "payer",
+        "coverage_end",
+        "referring_provider",
+        "provider_id",
+        "diagnosis_code",
+        "hcpcs_code",
+        "auth_number",
+        "signed"
+      ]
+    }
+  ]
+}

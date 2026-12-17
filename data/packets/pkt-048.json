@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-048",
+  "variant": "handwritten",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Fern Mockridge",
+    "patient_dob": "1968-06-23",
+    "member_id": "PCM-1346135",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-04-02",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-674155",
+    "referral_date": "2026-11-11",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-135993",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

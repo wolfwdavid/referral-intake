@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-069",
+  "variant": "low_quality_scan",
+  "scenario": "missing_auth_number",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Cedar Mockridge",
+    "patient_dob": "1987-05-07",
+    "member_id": "HLH-2992372",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-05-21",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-203962",
+    "referral_date": "2026-11-11",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "auth_required"
+  ],
+  "expected_decision": "hold"
+}

@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-037",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Alder Demoford",
+    "patient_dob": "1948-03-26",
+    "member_id": "TRC-1350599",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-08-14",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-133223",
+    "referral_date": "2026-11-17",
+    "diagnosis_code": "J44.9",
+    "hcpcs_code": "E1390",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

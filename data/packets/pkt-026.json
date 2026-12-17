@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-026",
+  "variant": "typed_alternate",
+  "scenario": "inactive_insurance",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Samplewood",
+    "patient_dob": "1967-07-13",
+    "member_id": "PCM-8752320",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2026-05-31",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-378927",
+    "referral_date": "2026-11-12",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-253376",
+    "signed": true
+  },
+  "expected_rules": [
+    "insurance_inactive"
+  ],
+  "expected_decision": "hold"
+}

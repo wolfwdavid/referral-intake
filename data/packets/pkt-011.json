@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-011",
+  "variant": "typed_standard",
+  "scenario": "inactive_insurance",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Indigo Fauxley",
+    "patient_dob": "1974-09-16",
+    "member_id": "HLH-1631330",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2026-09-22",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-301989",
+    "referral_date": "2026-11-14",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "insurance_inactive"
+  ],
+  "expected_decision": "hold"
+}

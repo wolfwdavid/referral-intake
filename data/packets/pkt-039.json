@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-039",
+  "variant": "unseen_layout",
+  "scenario": "missing_auth_number",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Garnet Fauxley",
+    "patient_dob": "1982-08-05",
+    "member_id": "PCM-3295416",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-07-18",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-228126",
+    "referral_date": "2026-11-12",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "auth_required"
+  ],
+  "expected_decision": "hold"
+}

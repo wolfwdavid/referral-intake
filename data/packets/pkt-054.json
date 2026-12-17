@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-054",
+  "variant": "handwritten",
+  "scenario": "missing_auth_number",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Mockridge",
+    "patient_dob": "1942-09-16",
+    "member_id": "PCM-5924052",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-09-09",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-405137",
+    "referral_date": "2026-11-13",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "auth_required"
+  ],
+  "expected_decision": "hold"
+}

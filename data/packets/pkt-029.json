@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-029",
+  "variant": "typed_alternate",
+  "scenario": "missing_diagnosis",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Garnet Fauxley",
+    "patient_dob": "1968-09-07",
+    "member_id": "TRC-3294181",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2028-01-02",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-868814",
+    "referral_date": "2026-11-11",
+    "diagnosis_code": null,
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:diagnosis_code"
+  ],
+  "expected_decision": "hold"
+}

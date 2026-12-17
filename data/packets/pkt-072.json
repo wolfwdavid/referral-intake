@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-072",
+  "variant": "low_quality_scan",
+  "scenario": "malformed_diagnosis",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Indigo Fauxley",
+    "patient_dob": "1946-09-06",
+    "member_id": "PCM-8122563",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-04-14",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-193138",
+    "referral_date": "2026-11-22",
+    "diagnosis_code": "496",
+    "hcpcs_code": "E1390",
+    "auth_number": "AUTH-298519",
+    "signed": true
+  },
+  "expected_rules": [
+    "diagnosis_format"
+  ],
+  "expected_decision": "hold"
+}

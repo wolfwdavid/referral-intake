@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-012",
+  "variant": "typed_standard",
+  "scenario": "malformed_diagnosis",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Indigo Synthwell",
+    "patient_dob": "1948-06-10",
+    "member_id": "TRC-2350831",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-04-24",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-485465",
+    "referral_date": "2026-11-21",
+    "diagnosis_code": "327.23",
+    "hcpcs_code": "E0601",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "diagnosis_format"
+  ],
+  "expected_decision": "hold"
+}

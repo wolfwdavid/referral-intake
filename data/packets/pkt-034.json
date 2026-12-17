@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-034",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Alder Mockridge",
+    "patient_dob": "1953-10-18",
+    "member_id": "TRC-8473540",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-11-18",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-749224",
+    "referral_date": "2026-11-06",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": "AUTH-511455",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

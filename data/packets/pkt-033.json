@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-033",
+  "variant": "unseen_layout",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Placeholder",
+    "patient_dob": "1965-02-20",
+    "member_id": "HLH-9810168",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-07-09",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-287042",
+    "referral_date": "2026-11-17",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

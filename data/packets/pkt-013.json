@@ -1,0 +1,25 @@
+{
+  "packet_id": "pkt-013",
+  "variant": "typed_standard",
+  "scenario": "missing_member_id",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Fixturon",
+    "patient_dob": "1962-07-05",
+    "member_id": null,
+    "payer": "Harborlight Health Plan",
+    "coverage_end": null,
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-371688",
+    "referral_date": "2026-11-12",
+    "diagnosis_code": "R26.81",
+    "hcpcs_code": "E0143",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:member_id",
+    "missing:coverage_end"
+  ],
+  "expected_decision": "hold"
+}

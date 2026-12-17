@@ -1,0 +1,25 @@
+{
+  "packet_id": "pkt-073",
+  "variant": "low_quality_scan",
+  "scenario": "missing_member_id",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Alder Placeholder",
+    "patient_dob": "1958-12-20",
+    "member_id": null,
+    "payer": "Harborlight Health Plan",
+    "coverage_end": null,
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-555175",
+    "referral_date": "2026-11-16",
+    "diagnosis_code": "G47.33",
+    "hcpcs_code": "E0601",
+    "auth_number": "AUTH-735415",
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:member_id",
+    "missing:coverage_end"
+  ],
+  "expected_decision": "hold"
+}

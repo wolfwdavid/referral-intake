@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-046",
+  "variant": "handwritten",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Juniper Samplewood",
+    "patient_dob": "1981-04-27",
+    "member_id": "TRC-2285235",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-10-11",
+    "referring_provider": "Dr. Test Clinician",
+    "provider_id": "PRV-463512",
+    "referral_date": "2026-11-18",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-806476",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

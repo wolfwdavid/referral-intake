@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-056",
+  "variant": "handwritten",
+  "scenario": "inactive_insurance",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Cedar Fauxley",
+    "patient_dob": "1980-10-14",
+    "member_id": "TRC-5047366",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2026-08-20",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-819353",
+    "referral_date": "2026-11-08",
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": null,
+    "signed": true
+  },
+  "expected_rules": [
+    "insurance_inactive"
+  ],
+  "expected_decision": "hold"
+}

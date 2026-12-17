@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-008",
+  "variant": "typed_standard",
+  "scenario": "missing_signature",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Fauxley",
+    "patient_dob": "1953-12-23",
+    "member_id": "HLH-8565017",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-05-01",
+    "referring_provider": "Dr. Nota Realperson",
+    "provider_id": "PRV-365539",
+    "referral_date": "2026-11-21",
+    "diagnosis_code": "J44.9",
+    "hcpcs_code": "E1390",
+    "auth_number": "AUTH-754148",
+    "signed": false
+  },
+  "expected_rules": [
+    "missing:signed"
+  ],
+  "expected_decision": "hold"
+}

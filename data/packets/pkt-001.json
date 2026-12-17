@@ -1,0 +1,22 @@
+{
+  "packet_id": "pkt-001",
+  "variant": "typed_standard",
+  "scenario": "complete",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Dune Placeholder",
+    "patient_dob": "1950-02-03",
+    "member_id": "HLH-4851719",
+    "payer": "Harborlight Health Plan",
+    "coverage_end": "2027-03-12",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-437920",
+    "referral_date": "2026-11-24",
+    "diagnosis_code": "M62.81",
+    "hcpcs_code": "K0001",
+    "auth_number": "AUTH-140092",
+    "signed": true
+  },
+  "expected_rules": [],
+  "expected_decision": "accept"
+}

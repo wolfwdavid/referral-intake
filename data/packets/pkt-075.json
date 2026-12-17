@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-075",
+  "variant": "low_quality_scan",
+  "scenario": "missing_referral_date",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Briar Fauxley",
+    "patient_dob": "1975-04-08",
+    "member_id": "PCM-6008027",
+    "payer": "Pinecrest Mutual",
+    "coverage_end": "2027-06-01",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-158688",
+    "referral_date": null,
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": "AUTH-754334",
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:referral_date"
+  ],
+  "expected_decision": "hold"
+}

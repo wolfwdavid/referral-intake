@@ -1,0 +1,24 @@
+{
+  "packet_id": "pkt-030",
+  "variant": "typed_alternate",
+  "scenario": "missing_referral_date",
+  "as_of": "2026-12-01",
+  "fields": {
+    "patient_name": "Ember Placeholder",
+    "patient_dob": "1952-10-21",
+    "member_id": "TRC-3399355",
+    "payer": "Tri-River Community Plan",
+    "coverage_end": "2027-06-12",
+    "referring_provider": "Dr. Ima Fictional",
+    "provider_id": "PRV-207684",
+    "referral_date": null,
+    "diagnosis_code": "I50.9",
+    "hcpcs_code": "E0260",
+    "auth_number": "AUTH-806766",
+    "signed": true
+  },
+  "expected_rules": [
+    "missing:referral_date"
+  ],
+  "expected_decision": "hold"
+}
